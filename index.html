@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMS Books</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #f9f9f9, #e3f2fd);
+      color: #333;
+    }
+    header {
+      background: #0d47a1;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+    .book-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      max-width: 900px;
+      padding: 30px;
+      display: flex;
+      gap: 20px;
+      animation: fadeIn 1.5s ease;
+    }
+    .book-card img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .book-card img:hover {
+      transform: scale(1.05);
+    }
+    .details {
+      flex: 1;
+    }
+    .details h2 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #0d47a1;
+    }
+    .details h3 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #555;
+    }
+    .details p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .buy-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 18px;
+      color: white;
+      background: #ff5722;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .buy-btn:hover {
+      background: #e64a19;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #0d47a1;
+      color: white;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    📚 BMS Books
+  </header>
+  <div class="container">
+    <div class="book-card">
+      <img src="Google_AI_Studio_2025-09-10T05_05_16.587Z.png" alt="Premsagar Book Cover">
+      <div class="details">
+        <h2>Premsagar</h2>
+        <h3>By Bidyut Mudi</h3>
+        <p>
+          *Premsagar* is a literary journey that captures emotions, struggles, and the essence of life. 
+          This book is written with deep passion and creativity, perfect for readers who love thoughtful and soulful stories.
+        </p>
+        <a href="upi://pay?pa=yourupiid@upi&pn=Bidyut%20Mudi&am=199&cu=INR" class="buy-btn">Buy Now - ₹60</a>
+      </div>
+    </div>
+  </div>
+  <footer>
+    © 2025 BMS Books | All Rights Reserved
+  </footer>
+</body>
+</html>
+<link rel="stylesheet" href="style.css">
